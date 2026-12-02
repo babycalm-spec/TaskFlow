@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.env
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+frontend/build/
+frontend/.env.local
+.npm/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+.dockerignore
+
+# Python virtual environments
+backend/.venv/
+backend/.venv315/
+backend/.venv312/
